@@ -2,8 +2,7 @@
 
 > **Lộ trình học tập:** Xem **tuần tự tất cả video** theo đúng thứ tự chương, từ đầu đến cuối. Mỗi video được đánh số thứ tự để bạn dễ dàng theo dõi tiến độ.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Repository-blue?logo=github)](https://github.com/)
-[![YouTube](https://img.shields.io/badge/YouTube-Playlist-red?logo=youtube)](https://youtube.com/)
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-blue?logo=github)](https://github.com/dx8297/Computer_Networks_and_Data_Communications.git)
 
 ---
 
